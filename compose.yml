@@ -1,6 +1,13 @@
-name: template-devcontainer
+name: slackronyms
 
 services:
+  app:
+    build:
+      context: .
+      dockerfile: appcontainer/Dockerfile
+    image: slackronyms:latest
+    env_file: .env
+
   dev:
     build:
       context: .
