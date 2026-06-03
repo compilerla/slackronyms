@@ -9,7 +9,8 @@ USER root
 # install system packages that don't come preinstalled on Alpine
 RUN apk add git \
             nodejs \
-            npm
+            npm \
+            openssh-client
 
 # switch back to $USER
 USER $USER
