@@ -1,10 +1,16 @@
 {
-  "name": "compilerla/template-devcontainer",
+  "name": "slackronyms",
   "dockerComposeFile": ["../compose.yml"],
   "service": "dev",
-  "runServices": ["dev", "docs"],
-  "workspaceFolder": "/home/compiler/src",
-  "postAttachCommand": ["/bin/bash", ".devcontainer/postAttach.sh"],
+  "runServices": [
+    "dev",
+    "docs"
+  ],
+  "workspaceFolder": "/compiler/app",
+  "postCreateCommand": [
+    "/bin/bash",
+    ".devcontainer/postCreate.sh"
+  ],
   "customizations": {
     "vscode": {
       // Set *default* container specific settings.json values on container create.
@@ -22,7 +28,12 @@
         "DavidAnson.vscode-markdownlint",
         "eamodio.gitlens",
         "esbenp.prettier-vscode",
-        "mhutchie.git-graph"
+        "mhutchie.git-graph",
+        "ms-python.black-formatter",
+        "ms-python.isort",
+        "ms-python.flake8",
+        "ms-python.python",
+        "tombi-toml.tombi"
       ]
     }
   }
