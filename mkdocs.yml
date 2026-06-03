@@ -1,7 +1,7 @@
-site_name: "compilerla/template-devcontainer: Documentation"
-repo_url: https://github.com/compilerla/template-devcontainer
+site_name: "compilerla/slackronyms: Documentation"
+repo_url: https://github.com/compilerla/slackronyms
 edit_uri: edit/main/docs
-site_url: https://compilerla.github.io/template-devcontainer
+site_url: https://compilerla.github.io/slackronyms
 
 theme:
   name: material

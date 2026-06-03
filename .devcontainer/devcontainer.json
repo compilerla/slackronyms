@@ -6,6 +6,9 @@
     "dev",
     "docs"
   ],
+  "forwardPorts": [
+    "docs:8001"
+  ],
   "workspaceFolder": "/compiler/app",
   "postCreateCommand": [
     "/bin/bash",

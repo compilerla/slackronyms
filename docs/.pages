@@ -1,4 +1,4 @@
 nav:
   - Home: README.md
-  - Features: features
-  - Usage: usage
+  - Setup: setup.md
+  - Development: development.md
