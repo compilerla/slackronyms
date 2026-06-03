@@ -1,1 +1,12 @@
+.coverage
+.DS_Store
+.env
 .git/
+.pytest_cache/
+node_modules/
+static/
+*.db
+*.egg-info
+*.log
+*.mo
+**/__pycache__/
